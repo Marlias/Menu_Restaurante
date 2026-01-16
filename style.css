@@ -1,0 +1,93 @@
+*{ /*Comportamento inicial - remov margens, padding, deixa no padrão e ajuda no layout ficar igual em telas.*/
+    margin: 0; /*espaço por fora do card*/
+    padding: 0; /* Espaço interno do card*/
+    box-sizing: border-box;
+}
+
+body{ /*controla fundo, fonte, cor e o espaço*/
+    font-family: 'Roboto', sans-serif;
+    background-color: #121212;
+    color: #f0f0f0; 
+    padding: 20px; /*espaço por dentro que deixa o conteudo "respirar"*/
+}
+
+.grid{ /*OrganizaResponsavel pelo alinhamento - coloca os cards lado a lado, ajusta automaticamente a largura, deixa a página responsiva, distruibui bem o espaço*/
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /*para deixar a grid responsiva, ajusta ao tamanho da tela, coluna automatica, impede o card ficar apertado e deixa bonito sem modificar*/
+    gap:20px; /*gap controla o espaço entre os cards na grid como se fosse o corredor entre as mesas de um restaurante*/
+    margin-top: 20px;
+}
+
+.card{ /*Item que fica dentro da organização Fundo bonito, sombra moderna, cantos arredondados, animação suave*/
+    background-color: #1e1e1e;
+    padding: 20px;
+    border-radius: 16px; /*arrendonda os cantos livrando aquele quadradudo :D */
+    box-shadow: 0 4px 12px rgba (0,0,0,0.3);
+    transition: 0.3s ease-in-out;
+}
+
+.card:hover{ /*estado quando o mouse passa por cima*/
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.5); /*Cria uma sombra atrás do card*/
+}
+
+.card img { /*imagem grande, sem distorcer, cortada do jeito certo, bordas arredondadas*/
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /*Faz com que a imagem cubra o espaço sem ficar esticada ou torta*/
+    border-radius: 12px;
+}
+
+.card h3 { /*nome do item mais forte, preço em destaque, descrição leve tudo pensado para leitura rápida*/
+    margin-top: 12px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.card .descricao {
+    color: #d9a066;
+    font-size: 14px;
+}
+
+.card .preco {
+    font-size: 18px;
+    font-weight: bold;
+    color: #d9a066; /* tom café elegante */
+    margin-bottom: 10px;
+}
+
+.card button { /*botão largo, cor café, contraste perfeito, hover bonito*/
+    width: 100%;
+    background-color: #d9a066;
+    color: #1e1e1e;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+}
+
+.card button:hover {
+    background-color: #a37552;
+}
+
+h1, h3 {
+    color: #ffff;
+}
+
+.descricao {
+    color:#cccc;
+}
+
+button:hover {
+    background-color: #444444;
+}
+
+.categoria{ /*card onde fica o card da categoria*/
+    background-color: #292929;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+}
